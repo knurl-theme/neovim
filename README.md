@@ -36,7 +36,7 @@ vim.cmd.colorscheme("knurl-poster")
 
 `knurl-poster`, `knurl-brass`, `knurl-enamel` and `knurl-patina`. Each one follows `'background'`, which Neovim sets from your terminal. To stay in one mode, add `-light` or `-dark`, as in `knurl-poster-dark`.
 
-Each theme's main color is used for keywords, links and selection. Strings, numbers, types, properties and functions each have a quiet color of their own, with Tree-sitter or a language server.
+Each theme's main color is used for keywords, links and selection. Functions, types, strings and numbers each have a color of their own, with Tree-sitter or a language server. Comments, parameters and properties are gray.
 
 Knurl needs Neovim 0.10 or later and a terminal with true color. It also comes for [Ghostty](https://github.com/knurl-theme/ghostty).
 
