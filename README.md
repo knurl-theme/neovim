@@ -4,8 +4,8 @@ Mid-century modernism for the working desk. A theme for [Neovim](https://neovim.
 
 <a href="https://knurl-theme.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/cobalt-dark.webp">
-    <img src="docs/screenshots/cobalt-light.webp" alt="Neovim in Knurl Cobalt">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/poster-dark.webp">
+    <img src="docs/screenshots/poster-light.webp" alt="Neovim in Knurl Poster">
   </picture>
 </a>
 
@@ -20,7 +20,7 @@ With [lazy.nvim](https://lazy.folke.io):
 	lazy = false,
 	priority = 1000,
 	config = function()
-		vim.cmd.colorscheme("knurl-cobalt")
+		vim.cmd.colorscheme("knurl-poster")
 	end,
 }
 ```
@@ -29,14 +29,14 @@ Or with Neovim's own package manager, in 0.12 or later:
 
 ```lua
 vim.pack.add({ { src = "https://github.com/knurl-theme/neovim", name = "knurl" } })
-vim.cmd.colorscheme("knurl-cobalt")
+vim.cmd.colorscheme("knurl-poster")
 ```
 
-## Accents
+## Siblings
 
-`knurl-cobalt`, `knurl-copper`, `knurl-garnet` and `knurl-malachite`. Each one follows `'background'`, which Neovim sets from your terminal. To stay in one mode, add `-light` or `-dark`, as in `knurl-cobalt-dark`.
+`knurl-poster`, `knurl-brass`, `knurl-enamel` and `knurl-patina`. Each one follows `'background'`, which Neovim sets from your terminal. To stay in one mode, add `-light` or `-dark`, as in `knurl-poster-dark`.
 
-The accent leads: keywords, links and the cursor. Strings, numbers, types, properties and functions each have a quiet color of their own, with Tree-sitter or a language server.
+Each sibling's color leads: keywords, links and selection. Strings, numbers, types, properties and functions each have a quiet color of their own, with Tree-sitter or a language server.
 
 Knurl needs Neovim 0.10 or later and a terminal with true color. It also comes for [Ghostty](https://github.com/knurl-theme/ghostty).
 
