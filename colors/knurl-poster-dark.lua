@@ -190,6 +190,8 @@ for group, look in pairs({
 	["@lsp.type.class"] = { link = "@type" },
 	["@lsp.type.struct"] = { link = "@type" },
 	["@lsp.type.interface"] = { fg = "#f8c147", italic = true },
+	["@lsp.type.union"] = { link = "@type" },
+	["@lsp.type.concept"] = { fg = "#f8c147", italic = true },
 	["@lsp.type.enum"] = { fg = "#ebcb8b" },
 	["@lsp.type.type"] = { link = "@type.definition" },
 	["@lsp.type.typeAlias"] = { link = "@type.definition" },

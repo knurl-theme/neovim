@@ -188,6 +188,8 @@
 	"@lsp.type.class": "@type",
 	"@lsp.type.struct": "@type",
 	"@lsp.type.interface": {"fg": "{type}", "italic": true},
+	"@lsp.type.union": "@type",
+	"@lsp.type.concept": {"fg": "{type}", "italic": true},
 	"@lsp.type.enum": {"fg": "{type-soft}"},
 	"@lsp.type.type": "@type.definition",
 	"@lsp.type.typeAlias": "@type.definition",
