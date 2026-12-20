@@ -17,7 +17,7 @@ BACKGROUNDS = {
     "DiffText": 3.5,
 }
 # The sixteen terminal colors, in order.
-TERMINAL = "ansi-black red green yellow blue pink cyan ansi-white ansi-bright-black red green yellow blue pink cyan ansi-bright-white"
+TERMINAL = "ansi-black red green yellow blue keyword cyan ansi-white ansi-bright-black red green yellow blue keyword cyan ansi-bright-white"
 
 
 def blend(hex_color, page):

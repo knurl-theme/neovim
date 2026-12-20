@@ -4,7 +4,7 @@ local function page()
 end
 
 local pages = {}
-for _, accent in ipairs({ "cobalt", "copper", "garnet", "malachite" }) do
+for _, accent in ipairs({ "poster", "brass", "enamel", "patina" }) do
 	for _, mode in ipairs({ "light", "dark" }) do
 		local name = ("knurl-%s-%s"):format(accent, mode)
 		vim.cmd.colorscheme(name)
