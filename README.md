@@ -2,12 +2,9 @@
 
 Mid-century modernism for the working desk. A theme for [Neovim](https://neovim.io), in light and dark.
 
-<a href="https://knurl-theme.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/poster-dark.webp">
-    <img src="docs/screenshots/poster-light.webp" alt="Neovim in Knurl Poster">
-  </picture>
-</a>
+[![Neovim in Knurl Poster, light and dark](https://knurl-theme.github.io/neovim/readme.webp)](https://knurl-theme.github.io/#neovim)
+
+[See all four themes](https://knurl-theme.github.io/#neovim)
 
 ## Install
 
